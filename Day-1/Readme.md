@@ -30,19 +30,19 @@ terraform destroy
 ## Evidences
 
 ### 1. terraform init
-![terraform init](./evidences/01-terraform-init.png)
+![terraform init](./Evidences/01-terraform-init.png)
 
 ### 2. terraform plan
-![terraform plan](./evidences/02-terraform-plan.png)
+![terraform plan](./Evidences/02-terraform-plan.png)
 
 ### 3. terraform apply
-![terraform apply](./evidences/03-terraform-apply.png)
+![terraform apply](./Evidences/03-terraform-apply.png)
 
 ### 4. AWS Console - VPC Created
-![vpc created](./evidences/04-aws-vpc.png)
+![vpc created](./Evidences/04-aws-vpc.png)
 
 ### 5. AWS Console - Subnet Created
-![subnet created](./evidences/05-aws-subnet.png)
+![subnet created](./Evidences/05-aws-subnet.png)
 
 ### 6. terraform destroy
-![terraform destroy](./evidences/06-terraform-destroy.png)
+![terraform destroy](./Evidences/06-terraform-destroy.png)
